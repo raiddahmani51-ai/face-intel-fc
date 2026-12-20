@@ -1,0 +1,6 @@
+{
+  "name": "FACE INTEL FC",
+  "description": "لعبة كرة قدم ثلاثية الأبعاد من FACE INTEL، مع مسيرة مهنية وسوق انتقالات ونموذج مباراة 11 ضد 11 قيد التطوير.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["career-mode", "transfer-market", "3d-football-match-prototype"]
+}
